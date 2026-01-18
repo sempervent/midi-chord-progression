@@ -1,0 +1,32 @@
+site_name: MIDI Chord Progression Documentation
+site_description: Documentation for the MIDI Chord Progression application
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Home: docs/index.md
+  - Architecture: docs/architecture.md
+  - Quickstart: docs/quickstart.md
+  - API Reference: docs/api.md
+  - Theory Engine: docs/theory.md
+  - Exports: docs/exports.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+
